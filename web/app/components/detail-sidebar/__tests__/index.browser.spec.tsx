@@ -68,7 +68,7 @@ async function renderSidebar({
         <ThemeProvider defaultPreference="light">
           <InitialDetailSidebarMode mode={mode}>
             <HotkeysProvider defaultOptions={{ hotkey: { platform: 'mac' } }}>
-              <div className="flex h-[720px]">
+              <div className="flex h-180">
                 <DetailSidebarFrame
                   renderTop={({ expand, onToggle }) => (
                     <header aria-label="Detail sidebar">
